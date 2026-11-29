@@ -1,37 +1,88 @@
-***Course:* DSA 1080A**
-**Group 4 Project**
+**DSA1080-Group 4 Project**
+
 **05. Future City Air Quality Sensors:**
-**Case study**-*Beijing Air Quality Analysis, 2013-2017*
 
+**Case Study**-*Beijing Air Quality Analysis, 2013-2017*
 
-Analysis of hourly pollution and weather records from 12 Beijing monitoring sites (420,768 rows, 18 columns), well above the 15,000-row and 10-column minimum. It looks at where and when PM2.5 and PM10 are worst and how weather relates to them.
+## ABOUT THE PROJECT
 
-## Team and roles
+This project analyses hourly pollution and weather records from 12 Beijing monitoring sites. It looks at where and when particulate pollution (PM2.5 and PM10) is worst, whether sites show consistent patterns, and how weather relates to PM2.5.
+
+The dataset has 420,768 rows and 18 columns, well above the required minimum of 15,000 rows and 10 columns. The analysis uses Python, Pandas and Matplotlib.
+
+## OBJECTIVES
+
+**Overall objective:** Show how particulate pollution varies across sites and over time, and support a realistic recommendation for monitoring and public warnings.
+
+**Research questions:**
+1. Which sites have the highest average PM2.5 and PM10?
+2. Which hours, months and seasons have the worst readings?
+3. Are patterns consistent across sites?
+4. How do temperature, humidity and wind speed relate to PM2.5?
+5. How often does each site exceed the chosen PM2.5 threshold?
+
+## COLLABORATORS
 
 | Member | Role |
 |---|---|
-| HADASSAH NDUA | Project Lead and Repo Manager |
-| SHANICE MAINA  | Data Acquisition and Documentation Lead |
-| SUMEYA ABDULLAHI | Foundations and Profiling Analyst |
-| ABIGAIL MUTINDA | Data Cleaning Lead |
-| ANNETTE OKWIRI & NEEMA MUTHONI | Analysis Leads |
-| JAMIE ODUOR | Visualization and Presentation Lead |
+| Hadassah Ndua | Project Lead and Repo Manager |
+| Shanice Maina | Data Acquisition and Documentation Lead |
+| Sumeya Abdullahi | Foundations and Profiling Analyst |
+| Abigail Mutinda | Data Cleaning Lead |
+| Annette Okwiri & Neema Muthoni | Analysis Lead |
+| Jamie Oduor | Visualization and Presentation Lead |
 
-## Dataset and usage rights
 
-- *Dataset:* Beijing Multi-Site Air Quality, Chen, S. (2017), UCI Machine Learning Repository
-- *URL:* https://archive.ics.uci.edu/dataset/501
-- *License:* CC BY 4.0 (free to use with attribution)
-- *Period:* March 2013 to February 2017, hourly
-- *Downloaded:* 29 October 2026
-- *Please cite:* Zhang, S. et al. (2017). Cautionary Tales on Air-Quality Improvement in Beijing. Proceedings of the Royal Society A, 473(2205), 20170457.
+## DATASET AND USAGE RIGHTS
 
-## How to reproduce
+| | |
+|---|---|
+| **Name** | Beijing Multi-Site Air Quality |
+| **Creator** | Chen, S. (2017), UCI Machine Learning Repository |
+| **URL** | https://archive.ics.uci.edu/dataset/501 |
+| **DOI** | https://doi.org/10.24432/C5RK5G |
+| **License** | CC BY 4.0 (free to use and share with attribution) |
+| **Original providers** | Beijing Municipal Environmental Monitoring Center (air quality); China Meteorological Administration (weather) |
+| **Period** | March 2013 to February 2017, hourly |
+| **Downloaded** | 29 October 2026 |
+| **Size** | 420,768 rows x 18 columns, 12 stations |
 
-1. Download the data from the URL above into data/raw/.
-2. Run pip install -r requirements.txt.
-3. Run the notebooks in notebooks/ in order (01 to 04).
+The 12 station files from the original dataset were combined into one file, `beijing_air_quality_combined.csv`. The data contains no personal information.
 
-## Documentation
+## CONTENTS
 
-See docs/ for the proposal, data dictionary and cleaning log.
+| File | What it contains |
+|---|---|
+| `final_proposal.md` | Project proposal, objectives and research questions |
+| `final_data_dictionary.md` | Description of every column |
+| `beijing_air_quality_combined.csv` | Combined dataset (all 12 stations) |
+| `data_set_foundations.ipynb` | Python fundamentals and proof of rows and columns |
+| `data_analysis.ipynb` | Data exploration and profiling |
+| `data_cleaning.ipynb` | Quality audit and cleaning |
+| `data_analysis2.ipynb` | Answers to the analytical questions |
+| `matplotlib_charts.ipynb` | Matplotlib charts |
+| `findings_summary.md` | One-page summary of findings |
+| `final_report.pdf` | Final report |
+| `Beijing PM2.5 PowerPoint Analysis` | Presentation slides |
+
+## HOW TO RUN
+
+1. Clone or download this repository. The data file is included, so no separate download is needed.
+2. Install the requirements:
+   ```
+   pip install pandas matplotlib jupyter
+   ```
+3. Open the notebooks in Jupyter and run them in this order: `data_set_foundations`, `data_analysis`, `data_cleaning`, `data_analysis2`, `matplotlib_charts`. Each notebook loads the CSV from the repository folder.
+
+## KNOWN DATA ISSUES
+
+- Missing values in every pollutant column (about 1.5% to 4.9%).
+- PM10 is lower than PM2.5 in about 5% of rows, which is physically inconsistent.
+- Data starts in March 2013 and ends in February 2017, so calendar-year comparisons mix seasons.
+- Humidity and air quality category are derived columns, not measured.
+
+## CITATIONS
+
+Zhang, S., Guo, B., Dong, A., He, J., Xu, Z. and Chen, S.X. (2017). Cautionary Tales on Air-Quality Improvement in Beijing. *Proceedings of the Royal Society A*, 473(2205), 20170457.
+
+
