@@ -13,6 +13,18 @@ The dataset has 420,768 rows and 18 columns, well above the required minimum of 
 ## OBJECTIVES
 
 **Overall objective:** Show how particulate pollution varies across sites and over time, and support a realistic recommendation for monitoring and public warnings.
+Objectives
+
+Overall Objective:
+To analyze air pollution levels across different monitoring sites in Beijing from 2013 to 2017 and identify patterns in particulate matter pollution over time.
+
+Specific Objectives:
+
+1. To identify monitoring sites with the highest average PM2.5 and PM10 concentrations.
+2. To examine changes in air pollution levels across different seasons and years.
+3. To investigate the relationship between weather conditions and particulate matter pollution.
+4. To compare pollution levels across the 12 monitoring stations in Beijing.
+5. To identify patterns in air quality data that can support better environmental monitoring and public health awareness.
 
 **Research questions:**
 1. Which sites have the highest average PM2.5 and PM10?
