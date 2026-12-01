@@ -2,7 +2,7 @@
 
 **05. Future City Air Quality Sensors:**
 
-**Case Study**-*Beijing Air Quality Analysis, 2013-2017*
+**Case Study-Beijing Air Quality Analysis, 2013-2017**
 
 ## ABOUT THE PROJECT
 
