@@ -12,10 +12,7 @@ The dataset has 420,768 rows and 18 columns, well above the required minimum of 
 
 ## OBJECTIVES
 
-**Overall objective:** Show how particulate pollution varies across sites and over time, and support a realistic recommendation for monitoring and public warnings.
-Objectives
-
-Overall Objective:
+**Overall objective:** 
 To analyze air pollution levels across different monitoring sites in Beijing from 2013 to 2017 and identify patterns in particulate matter pollution over time.
 
 Specific Objectives:
