@@ -120,17 +120,7 @@ Five charts are in matplotlib_charts.ipynb:
 4. [FILL IN: category-share chart]
 5. [FILL IN: additional chart]
 
-## Contributions
 
-| Member | Student ID | Contribution |
-|---|---|---|
-| Hadassah Ndua | [ID] | [FILL IN] |
-| Shanice Maina | [ID] | Dataset selection and provenance, proposal, data dictionary |
-| Sumeya Abdullahi | [ID] | [FILL IN] |
-| Abigail Mutinda | [ID] | [FILL IN] |
-| Annette Okwiri | [ID] | [FILL IN] |
-| Neema Muthoni | [ID] | [FILL IN] |
-| Jamie Oduor | [ID] | [FILL IN] |
 
 ## CITATIONS
 
