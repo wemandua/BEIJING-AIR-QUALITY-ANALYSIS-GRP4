@@ -34,7 +34,7 @@ Specific Objectives:
 
 | Member | Role | 
 |---|---|
-| Hadassah Ndua | Project Lead and Repo Manager |
+| Hadassah Ndua | Project Lead and Repository Manager |
 | Shanice Maina | Data Acquisition and Documentation Lead |
 | Sumeya Abdullahi | Foundations and Profiling Analyst |
 | Abigail Mutinda | Data Cleaning Lead |
