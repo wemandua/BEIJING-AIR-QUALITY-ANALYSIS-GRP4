@@ -32,7 +32,7 @@ Specific Objectives:
 
 ## COLLABORATORS
 
-| Member | Role |
+| Member | Role | 
 |---|---|
 | Hadassah Ndua | Project Lead and Repo Manager |
 | Shanice Maina | Data Acquisition and Documentation Lead |
@@ -89,6 +89,48 @@ The 12 station files from the original dataset were combined into one file, `bei
 - PM10 is lower than PM2.5 in about 5% of rows, which is physically inconsistent.
 - Data starts in March 2013 and ends in February 2017, so calendar-year comparisons mix seasons.
 - Humidity and air quality category are derived columns, not measured.
+
+  ## Cleaning summary
+
+| | Before cleaning | After cleaning |
+|---|---|---|
+| Rows | 420,768 | [FILL IN] |
+| Columns | 18 | [FILL IN] |
+| Missing values | [FILL IN] | [FILL IN] |
+| Duplicate rows | 0 | [FILL IN] |
+
+Cleaned data meets the 15,000-row and 10-column minimum. Every cleaning decision and its reason is in data_cleaning.ipynb.
+
+## Key findings
+
+1. [FILL IN: which sites have the highest PM2.5]
+2. [FILL IN: which months and hours are worst]
+3. [FILL IN: whether sites behave consistently]
+4. [FILL IN: how weather relates to PM2.5]
+5. [FILL IN: how often each site exceeds the threshold]
+
+See findings_summary.md and final_report.pdf for detail.
+
+## Visualizations
+
+Five charts are in matplotlib_charts.ipynb:
+1. [FILL IN: comparison bar chart]
+2. [FILL IN: time-series line chart]
+3. [FILL IN: distribution histogram]
+4. [FILL IN: category-share chart]
+5. [FILL IN: additional chart]
+
+## Contributions
+
+| Member | Student ID | Contribution |
+|---|---|---|
+| Hadassah Ndua | [ID] | [FILL IN] |
+| Shanice Maina | [ID] | Dataset selection and provenance, proposal, data dictionary |
+| Sumeya Abdullahi | [ID] | [FILL IN] |
+| Abigail Mutinda | [ID] | [FILL IN] |
+| Annette Okwiri | [ID] | [FILL IN] |
+| Neema Muthoni | [ID] | [FILL IN] |
+| Jamie Oduor | [ID] | [FILL IN] |
 
 ## CITATIONS
 
