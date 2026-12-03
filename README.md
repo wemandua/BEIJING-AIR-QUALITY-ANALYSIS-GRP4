@@ -90,7 +90,7 @@ The 12 station files from the original dataset were combined into one file, `bei
 - Data starts in March 2013 and ends in February 2017, so calendar-year comparisons mix seasons.
 - Humidity and air quality category are derived columns, not measured.
 
-  ## Cleaning summary
+ ## Cleaning summary
 
 | | Before cleaning | After cleaning |
 |---|---|---|
