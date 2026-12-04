@@ -114,11 +114,18 @@ See findings_summary.md and final_report.pdf for detail.
 ## Visualizations
 
 Five charts are in matplotlib_charts.ipynb:
-1. [FILL IN: comparison bar chart]
-2. [FILL IN: time-series line chart]
-3. [FILL IN: distribution histogram]
-4. [FILL IN: category-share chart]
-5. [FILL IN: additional chart]
+1. 
+
+<img width="420" height="260" alt="Screenshot 2026-12-04 145316" src="https://github.com/user-attachments/assets/50df3d1e-75ab-4e58-811b-193626c2bbf2" />
+3. [distribution histogram]
+
+<img width="447" height="214" alt="image" src="https://github.com/user-attachments/assets/e204022e-c184-4c70-9135-4adc732cc0f2" />
+
+4. [category-share chart]
+
+5. <img width="326" height="143" alt="image" src="https://github.com/user-attachments/assets/58c6ba75-c012-467f-8310-878166c6229d" />
+
+6. [FILL IN: additional chart]
 
 
 
