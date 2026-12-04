@@ -103,15 +103,14 @@ Cleaned data meets the 15,000-row and 10-column minimum. Every cleaning decision
 
 ## Key findings
 
-1. [which sites have the highest PM2.5]
+ [which sites have the highest PM2.5]
 
 
-2. <img width="338" height="73" alt="image" src="https://github.com/user-attachments/assets/17955143-07b5-4c6b-9031-140cc131e96e" />
+ <img width="338" height="73" alt="image" src="https://github.com/user-attachments/assets/17955143-07b5-4c6b-9031-140cc131e96e" />
 
-3. [which months and hours are worst]
-4. 
+ [which months and hours are worst]
 
-5. <img width="350" height="92" alt="image" src="https://github.com/user-attachments/assets/dd96fc2c-36ac-45f8-bf07-5f1cbc31a07e" />
+ <img width="350" height="92" alt="image" src="https://github.com/user-attachments/assets/dd96fc2c-36ac-45f8-bf07-5f1cbc31a07e" />
 
 
 <img width="347" height="73" alt="image" src="https://github.com/user-attachments/assets/d62b518e-c87a-4906-a8ec-82a7ae1f09d1" />
@@ -127,10 +126,10 @@ Five charts are in matplotlib_charts.ipynb:
 
 <img width="447" height="214" alt="image" src="https://github.com/user-attachments/assets/e204022e-c184-4c70-9135-4adc732cc0f2" />
 
-5. <img width="326" height="143" alt="image" src="https://github.com/user-attachments/assets/58c6ba75-c012-467f-8310-878166c6229d" />
+ <img width="326" height="143" alt="image" src="https://github.com/user-attachments/assets/58c6ba75-c012-467f-8310-878166c6229d" />
 
 
-6. <img width="453" height="234" alt="image" src="https://github.com/user-attachments/assets/7a8799b3-6922-42ce-95fb-4ce0378da51f" />
+ <img width="453" height="234" alt="image" src="https://github.com/user-attachments/assets/7a8799b3-6922-42ce-95fb-4ce0378da51f" />
 
 
 
